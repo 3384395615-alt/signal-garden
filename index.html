@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Signal Garden is a tiny open-source website for collecting useful sparks, prompts, and small decisions.">
+    <meta name="theme-color" content="#f7f8f3">
+    <title>Signal Garden</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Signal Garden home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>Signal Garden</span>
+      </a>
+      <nav class="nav" aria-label="Primary navigation">
+        <a href="#seed">Seed</a>
+        <a href="#patterns">Patterns</a>
+        <a href="#notes">Notes</a>
+      </nav>
+      <a class="header-action" href="#seed">Start</a>
+    </header>
+
+    <main id="top">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Open-source micro site</p>
+          <h1 id="hero-title">Grow a clearer signal from the small thoughts you almost miss.</h1>
+          <p class="hero-text">A calm little page for capturing ideas, sorting them by energy, and turning one into a next step.</p>
+          <div class="hero-actions" aria-label="Hero actions">
+            <a class="button primary" href="#seed">Plant a signal</a>
+            <a class="button secondary" href="#patterns">See patterns</a>
+          </div>
+        </div>
+        <figure class="hero-media">
+          <img src="assets/hero.png" alt="A luminous arrangement of translucent cards and notes on a bright studio surface.">
+        </figure>
+      </section>
+
+      <section class="ticker" aria-label="Ways to use Signal Garden">
+        <span>Capture</span>
+        <span>Sort</span>
+        <span>Notice</span>
+        <span>Choose</span>
+        <span>Act</span>
+      </section>
+
+      <section class="seed-section" id="seed" aria-labelledby="seed-title">
+        <div class="section-heading">
+          <p class="eyebrow">Seed board</p>
+          <h2 id="seed-title">Pick the thought with the strongest pull.</h2>
+        </div>
+        <div class="workspace">
+          <form class="seed-form" id="seed-form">
+            <label for="seed-input">New signal</label>
+            <div class="input-row">
+              <input id="seed-input" name="seed" type="text" maxlength="90" placeholder="Write a thought worth keeping">
+              <button class="icon-button" type="submit" aria-label="Add signal">+</button>
+            </div>
+            <p class="form-hint">Short notes work best. Keep it concrete.</p>
+          </form>
+          <div class="seed-list" id="seed-list" aria-live="polite"></div>
+        </div>
+      </section>
+
+      <section class="patterns" id="patterns" aria-labelledby="patterns-title">
+        <div class="pattern-copy">
+          <p class="eyebrow">Pattern pass</p>
+          <h2 id="patterns-title">The page is tiny on purpose.</h2>
+          <p>It favors quick capture over heavy systems. Add a signal, raise or lower its energy, then choose one thing to do next.</p>
+        </div>
+        <div class="pattern-grid">
+          <article>
+            <span class="stat">04</span>
+            <h3>Starter signals</h3>
+            <p>Enough to show the shape without pretending your life is a dashboard.</p>
+          </article>
+          <article>
+            <span class="stat">01</span>
+            <h3>Chosen action</h3>
+            <p>One next step beats a beautiful pile of untouched notes.</p>
+          </article>
+          <article>
+            <span class="stat">0kb</span>
+            <h3>No framework</h3>
+            <p>Static files only, so the repo stays friendly to fork, remix, and publish.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="notes" id="notes" aria-labelledby="notes-title">
+        <h2 id="notes-title">A few quiet rules</h2>
+        <ol>
+          <li>Write the thought before you judge it.</li>
+          <li>Give energy to what creates motion.</li>
+          <li>Delete anything that only performs importance.</li>
+          <li>Leave with one small action.</li>
+        </ol>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>Signal Garden is released under the MIT License.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
